@@ -214,7 +214,7 @@ Each test sample contains:
 
 #### Model Performance
 
-![Case 118 Evaluation Results](Images/Evaluation_118.png)
+![Case 118 Evaluation Results](Images/Evaluation_IEEE118.png)
 
 *Figure 7: Evaluation results for IEEE 118-bus system showing the rankings of critical N-1 contingencies compared to the top 50th percentile.*
 
