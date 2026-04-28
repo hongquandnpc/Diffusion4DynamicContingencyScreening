@@ -275,6 +275,28 @@ Place checkpoints in a `checkpoint/` subfolder within each case directory:
 
 ---
 
+## Citation
+
+If you find this work useful in your research, please cite:
+
+```bibtex
+@misc{tran2026diffusion,
+  title     = {A Diffusion-based Generative Machine Learning Paradigm for Dynamic Contingency Screening},
+  author    = {Tran, Q. and Muknahallipatna, S. S. and Duan, D. and Nguyen, N.},
+  year      = {2026},
+  month     = {April},
+  eprint    = {2510.04470},
+  archivePrefix = {arXiv},
+  primaryClass  = {eess.SY},
+  doi       = {10.48550/arXiv.2510.04470},
+  url       = {https://arxiv.org/abs/2510.04470}
+}
+```
+
+> Q. Tran, S. S. Muknahallipatna, D. Duan, and N. Nguyen, "A Diffusion-based Generative Machine Learning Paradigm for Dynamic Contingency Screening," Apr. 25, 2026, arXiv: arXiv:2510.04470. doi: [10.48550/arXiv.2510.04470](https://doi.org/10.48550/arXiv.2510.04470).
+
+---
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
