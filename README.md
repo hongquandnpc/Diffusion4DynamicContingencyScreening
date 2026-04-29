@@ -280,16 +280,14 @@ Place checkpoints in a `checkpoint/` subfolder within each case directory:
 If you find this work useful in your research, please cite:
 
 ```bibtex
-@misc{tran2026diffusion,
-  title     = {A Diffusion-based Generative Machine Learning Paradigm for Dynamic Contingency Screening},
-  author    = {Tran, Q. and Muknahallipatna, S. S. and Duan, D. and Nguyen, N.},
-  year      = {2026},
-  month     = {April},
-  eprint    = {2510.04470},
-  archivePrefix = {arXiv},
-  primaryClass  = {eess.SY},
-  doi       = {10.48550/arXiv.2510.04470},
-  url       = {https://arxiv.org/abs/2510.04470}
+@misc{tran2026diffusionbasedgenerativemachinelearning,
+      title={A Diffusion-based Generative Machine Learning Paradigm for Dynamic Contingency Screening}, 
+      author={Quan Tran and Suresh S. Muknahallipatna and Dongliang Duan and Nga Nguyen},
+      year={2026},
+      eprint={2510.04470},
+      archivePrefix={arXiv},
+      primaryClass={eess.SY},
+      url={https://arxiv.org/abs/2510.04470}, 
 }
 ```
 
